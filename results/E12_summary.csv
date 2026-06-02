@@ -1,0 +1,16 @@
+regime,method,n,mean_iter,median_iter,success_rate
+X0=0,Original,80,80.775,54.5,1.0
+X0=0,Search_m,80,75.4,53.0,1.0
+X0=0,Search_mk,80,75.4,53.0,1.0
+X0=0,Oracle_m,80,73.2875,52.0,1.0
+X0=0,Oracle_mk,80,73.2875,52.0,1.0
+X0!=0,Original,78,74.96153846153847,54.0,0.975
+X0!=0,Search_m,78,70.2948717948718,50.5,0.9875
+X0!=0,Search_mk,78,68.92307692307692,50.5,1.0
+X0!=0,Oracle_m,78,68.5,50.5,1.0
+X0!=0,Oracle_mk,78,58.80769230769231,40.5,1.0
+X0=warm,Original,80,80.5875,54.5,1.0
+X0=warm,Search_m,80,75.1625,49.5,1.0
+X0=warm,Search_mk,80,74.175,52.5,1.0
+X0=warm,Oracle_m,80,73.35,48.0,1.0
+X0=warm,Oracle_mk,80,64.175,43.5,1.0
